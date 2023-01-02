@@ -6,7 +6,7 @@ CITools is a console application which allows you to set up interface contracts 
 
 ## Install ans receive automatic updates
 [INSTALLER](popajul.github.io/CITools/installer/Publish.html)
-## Set input json file path and output folder path
+
 ## Example of use
 ### Display available commands
 ![commands](https://github.com/Popajul/CITools/blob/97efedf0c64af43d21fcf3468f65db92a9f3d601/WikiImages/Commands.png)
