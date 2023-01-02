@@ -9,25 +9,26 @@ CITools is a console application which allows you to set up interface contracts 
 ## Set input json file path and output folder path
 ## Example of use
 ### Display available commands
-[[commands](https://github.com/Popajul/CITools/tree/master/WikiImages/Commands.png)]
+[commands](https://github.com/Popajul/CITools/tree/master/WikiImages/Commands.png)
+
 ### Set input json file path and output folder path
-![commands](https://github.com/Popajul/CITools/tree/master/WikiImages/config.png)
+[config](https://github.com/Popajul/CITools/tree/master/WikiImages/config.png)
 ### Display available endpoints
-![commands](https://github.com/Popajul/CITools/tree/master/WikiImages/DisplayAll.png)
+[displayall](https://github.com/Popajul/CITools/tree/master/WikiImages/DisplayAll.png)
 ### Create a selection by index or keyword
-![commands](https://github.com/Popajul/CITools/tree/master/WikiImages/SelectbyIndex.png)
-![commands](https://github.com/Popajul/CITools/tree/master/WikiImages/SelectByKeywords.png)
+[select](https://github.com/Popajul/CITools/tree/master/WikiImages/SelectbyIndex.png)
+[select](https://github.com/Popajul/CITools/tree/master/WikiImages/SelectByKeywords.png)
 ### Display selection
-![commands](https://github.com/Popajul/CITools/tree/master/WikiImages/DisplaySelection.png)
+[display](https://github.com/Popajul/CITools/tree/master/WikiImages/DisplaySelection.png)
 ### Add endpoints to selection by index or keyword
-![commands](https://github.com/Popajul/CITools/tree/master/WikiImages/AddByIndex.png)
-![commands](https://github.com/Popajul/CITools/tree/master/WikiImages/AddByKey.png)
+[add](https://github.com/Popajul/CITools/tree/master/WikiImages/AddByIndex.png)
+[add](https://github.com/Popajul/CITools/tree/master/WikiImages/AddByKey.png)
 ### Remove endpoints selected by index or keyword
-![commands](https://github.com/Popajul/CITools/tree/master/WikiImages/RemoveByKey.png)
+[remove](https://github.com/Popajul/CITools/tree/master/WikiImages/RemoveByKey.png)
 ### Export selection in yaml or json
-![commands](https://github.com/Popajul/CITools/tree/master/WikiImages/exportjson.png)
-![commands](https://github.com/Popajul/CITools/tree/master/WikiImages/exportyaml.png)
+[export](https://github.com/Popajul/CITools/tree/master/WikiImages/exportjson.png)
+[export](https://github.com/Popajul/CITools/tree/master/WikiImages/exportyaml.png)
 ### Files are created in output folder directory
-![commands](https://github.com/Popajul/CITools/tree/master/WikiImagess/files.png)
+[files](https://github.com/Popajul/CITools/tree/master/WikiImagess/files.png)
 ### close app
-![commands](hhttps://github.com/Popajul/CITools/tree/master/WikiImages/quit.png)
+[close](hhttps://github.com/Popajul/CITools/tree/master/WikiImages/quit.png)
