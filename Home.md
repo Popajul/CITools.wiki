@@ -10,7 +10,7 @@ CITools is a console application which allows you to set up interface contracts 
 ## Example of use
 ### Display available commands
 [commands](https://github.com/Popajul/CITools/tree/master/WikiImages/Commands.png)
-
+[[/WikiImages/Commands.png|commands]]
 ### Set input json file path and output folder path
 [config](https://github.com/Popajul/CITools/tree/master/WikiImages/config.png)
 ### Display available endpoints
