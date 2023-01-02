@@ -30,4 +30,4 @@ CITools is a console application which allows you to set up interface contracts 
 ### Files are created in output folder directory
 [files](https://github.com/Popajul/CITools/tree/master/WikiImages/files.png)
 ### close app
-[close](hhttps://github.com/Popajul/CITools/tree/master/WikiImages/quit.png)
+[close](https://github.com/Popajul/CITools/tree/master/WikiImages/quit.png)
