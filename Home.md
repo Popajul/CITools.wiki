@@ -5,7 +5,7 @@
 CITools is a console application which allows you to set up interface contracts by selecting endpoints from a json document based on the Open Api standard
 
 ## Install ans receive automatic updates
-[INSTALLER](popajul.github.io/CITools/installer/Publish.html)
+[INSTALLER](https://popajul.github.io/CITools/installer/Publish.html)
 
 ## Example of use
 ### Display available commands
