@@ -29,6 +29,6 @@ CITools is a console application which allows you to set up interface contracts 
 [export](https://github.com/Popajul/CITools/tree/master/WikiImages/exportjson.png)
 [export](https://github.com/Popajul/CITools/tree/master/WikiImages/exportyaml.png)
 ### Files are created in output folder directory
-[files](https://github.com/Popajul/CITools/tree/master/WikiImagess/files.png)
+[files](https://github.com/Popajul/CITools/tree/master/WikiImages/files.png)
 ### close app
 [close](hhttps://github.com/Popajul/CITools/tree/master/WikiImages/quit.png)
